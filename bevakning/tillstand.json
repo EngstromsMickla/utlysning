@@ -1,7 +1,7 @@
 {
  "for_hand": {
-  "formas": "2026-11-16",
-  "horizon-europe": "2026-11-02",
+  "formas": "2026-11-30",
+  "horizon-europe": "2026-11-30",
   "tillvaxtverket": "2026-11-02"
  },
  "kallor": {
@@ -12,15 +12,33 @@
     "2026-11-17",
     "2027-04-15"
    ],
-   "last": "2026-11-23"
+   "last": "2026-11-30"
   },
   "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home": {
    "avtryck": "25d21a6a559431d9",
    "datum": [],
-   "last": "2026-11-23"
+   "last": "2026-11-30"
+  },
+  "https://formas.se/kunskap-och-fordjupning/nyheter/nyhetsbrev.html": {
+   "avtryck": "de0e93444bb7b4de",
+   "datum": [],
+   "last": "2026-11-30"
+  },
+  "https://formas.se/soka-finansiering/alla-utlysningar/utlysningar/2026-07-08-effekt-fran-forskning-till-nytta-2026.html": {
+   "avtryck": "cb1ac2037aaa87e5",
+   "datum": [
+    "2025-02-11",
+    "2026-11-19",
+    "2027-01-28",
+    "2027-02-11",
+    "2027-09-14",
+    "2027-10-01",
+    "2030-09-30"
+   ],
+   "last": "2026-11-30"
   },
   "https://www.energimyndigheten.se/utlysningar/driving-urban-transitions-hallbar-urban-omstallning-inom-europeiskt-partnerskap/": {
-   "avtryck": "fa9e08c87d16ca30",
+   "avtryck": "89f691aa4f51eb49",
    "datum": [
     "2026-08-27",
     "2026-09-01",
@@ -29,10 +47,10 @@
     "2026-11-17",
     "2027-04-15"
    ],
-   "last": "2026-11-23"
+   "last": "2026-11-30"
   },
   "https://www.energimyndigheten.se/utlysningar/effektiv-energianvandning-i-bebyggelsen-for-ett-hallbart-energisystem/": {
-   "avtryck": "afe833fcba932a7a",
+   "avtryck": "49e02c4878abaf28",
    "datum": [
     "2026-06-11",
     "2026-08-27",
@@ -40,54 +58,62 @@
     "2027-05-01",
     "2031-12-31"
    ],
-   "last": "2026-11-23"
+   "last": "2026-11-30"
   },
   "https://www.sbuf.se/projektprocess-rapportering/1-sok-finansiering": {
    "avtryck": "20e3017aca7ebfd7",
    "datum": [],
-   "last": "2026-11-23"
+   "last": "2026-11-30"
   },
   "https://www.sbuf.se/projektprocess-rapportering/1-sok-finansiering/ansokningstider": {
    "avtryck": "e613aab7d0d9a3b5",
    "datum": [],
-   "last": "2026-11-23"
+   "last": "2026-11-30"
   },
   "https://www.sbuf.se/projektprocess-rapportering/1-sok-finansiering/vem-kan-soka": {
    "avtryck": "c3b6173fcaf6768d",
    "datum": [],
-   "last": "2026-11-23"
+   "last": "2026-11-30"
   },
   "https://www.sbuf.se/projektprocess-rapportering/1-sok-finansiering/vilka-projekt-kan-fa-bidrag": {
    "avtryck": "3db1f103dd8f887d",
    "datum": [],
-   "last": "2026-11-23"
+   "last": "2026-11-30"
+  },
+  "https://www.vinnova.se/e/utlysning-2024-01497/innovationsprojekt-i-omstallningslabb-2026-04251/": {
+   "avtryck": "5f75c86ddb594178",
+   "datum": [],
+   "last": "2026-11-30"
+  },
+  "https://www.vinnova.se/e/utlysning-2024-01497/labbsamordnare-till-omstallningslabb-2026-04252/": {
+   "avtryck": "84ad312bc9adc6ae",
+   "datum": [],
+   "last": "2026-11-30"
   },
   "https://www.vinnova.se/en/calls-for-proposals/advanced-digitalization-industrial-2024-04161/industrial-flexible-energy-control-with-2026-02019/": {
-   "avtryck": "bdbd9772873fe240",
+   "avtryck": "cfb81fa0f13008d5",
    "datum": [
     "2027-03-19",
     "2027-04-15"
    ],
-   "last": "2026-11-23"
+   "last": "2026-11-30"
   },
   "https://www.vinnova.se/en/calls-for-proposals/eureka-cluster-within-sustainable-development/eureka-smart-international-2026-01106/": {
-   "avtryck": "76d935dc2ed35a8d",
+   "avtryck": "0ff14cc6a5fe3205",
    "datum": [],
-   "last": "2026-11-23"
+   "last": "2026-11-30"
   },
   "https://www.vinnova.se/en/calls-for-proposals/innovative-startups/innovative-startups-2026": {
-   "avtryck": "884ac5004adc8af9",
+   "avtryck": "88c83bd13c178c36",
    "datum": [
     "2027-03-23"
    ],
-   "last": "2026-11-23"
+   "last": "2026-11-30"
   },
   "https://www.vinnova.se/m/horisont-europa/kontakt/": {
-   "avtryck": "7ed1d1545b5989f7",
-   "datum": [
-    "2026-08-25"
-   ],
-   "last": "2026-11-23"
+   "avtryck": "df0c3df8989c6a14",
+   "datum": [],
+   "last": "2026-11-30"
   }
  },
  "listor": {
@@ -127,6 +153,7 @@
     "2026-11-15",
     "2026-11-17",
     "2026-11-18",
+    "2026-11-25",
     "2026-12-02",
     "2026-12-04",
     "2026-12-08",
@@ -154,6 +181,8 @@
     "https://www.energimyndigheten.se/utlysningar/intresseanmalan-for-ipcei-projekt-inom-innovativ-karnteknik/",
     "https://www.energimyndigheten.se/utlysningar/investerings--och-driftstod-for-bio-ccs-genom-omvand-auktion/",
     "https://www.energimyndigheten.se/utlysningar/konceptutveckling-av-innovationer-med-affarsfokus/",
+    "https://www.energimyndigheten.se/utlysningar/kraftlyftet-effektiv-energianvandning-investeringsstod/",
+    "https://www.energimyndigheten.se/utlysningar/kraftlyftet-effektiv-energianvandning-projekteringsstod/",
     "https://www.energimyndigheten.se/utlysningar/kraftlyftet-produktion-och-lagring/",
     "https://www.energimyndigheten.se/utlysningar/laddinfrastruktur-for-fartyg-i-hamnar/",
     "https://www.energimyndigheten.se/utlysningar/laddinfrastruktur-for-tunga-vagtransporter-pa-fastigheter-med-lastning-och-lossning/",
@@ -200,11 +229,11 @@
     "https://tillvaxtverket.se/tillvaxtverket/sokfinansiering/planeradeutlysningar.1954.html",
     "https://tillvaxtverket.se/tillvaxtverket/sokfinansiering/utlysningar.1139.html",
     "https://tillvaxtverket.se/tillvaxtverket/sokfinansiering/utlysningar.1139.html?sv.target=12.2a2ae249185be5f310ffb1d&sv.12.2a2ae249185be5f310ffb1d.route=%2F",
-    "https://tillvaxtverket.se/tillvaxtverket/sokfinansiering/utlysningar/utlysningar/bidratillbredbandsutvecklingen.13079.html",
     "https://tillvaxtverket.se/tillvaxtverket/sokfinansiering/utlysningar/utlysningar/bidratillenergieffektiviseringiskaneblekingesnaringsliv.13120.html",
     "https://tillvaxtverket.se/tillvaxtverket/sokfinansiering/utlysningar/utlysningar/bidratillengronomstallninggenomfornybarenergi.13121.html",
     "https://tillvaxtverket.se/tillvaxtverket/sokfinansiering/utlysningar/utlysningar/cirkularekonomiimellerstanorrland.13067.html",
     "https://tillvaxtverket.se/tillvaxtverket/sokfinansiering/utlysningar/utlysningar/forbattraindustriellkapacitetforattframjaforsvarsformagan.13065.html",
+    "https://tillvaxtverket.se/tillvaxtverket/sokfinansiering/utlysningar/utlysningar/forstudierregionalatematiskakraftsamlingarforenokadlivsmedelsproduktion.13333.html",
     "https://tillvaxtverket.se/tillvaxtverket/sokfinansiering/utlysningar/utlysningar/framjafornybarenergi.13066.html",
     "https://tillvaxtverket.se/tillvaxtverket/sokfinansiering/utlysningar/utlysningar/framjaforskningochinnovationiskaneblekinge.13124.html",
     "https://tillvaxtverket.se/tillvaxtverket/sokfinansiering/utlysningar/utlysningar/innovationsstodtillforetagforencirkularekonomi.13123.html",
@@ -232,7 +261,7 @@
    ]
   }
  },
- "senaste_korning": "2026-11-23",
+ "senaste_korning": "2026-11-30",
  "vinnova_sedda": [
   "2026-00518",
   "2026-01806",
@@ -248,5 +277,5 @@
   "2026-03892",
   "2026-03975"
  ],
- "vinnova_senast": "2026-11-23"
+ "vinnova_senast": "2026-11-30"
 }
