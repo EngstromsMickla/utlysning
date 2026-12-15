@@ -126,14 +126,16 @@ test("Formas Effekt: forskare med partner passar, företag utan partner passar i
 });
 
 test("Kommande utlysning utan sista dag blir kanske, inte passar inte", () => {
-  const p = post("vinnova-omstallningslabb-2026");
+  // En planerad utlysning utan sista dag, byggd ur en verklig post.
+  const p = { ...post("vinnova-omstallningslabb-2026"), status: "kommande",
+    tidpunkter: [{ typ: "oppnar", datum: "2026-12-01", preliminar: true, beskrivning: "i december 2026" }] };
   const r = bedomPost(p, { organisationstyp: "kommun_region", sektor: ["bygg_fastighet"], mognad: "test_demo", bidragsbehov: "2_till_5", tidshorisont: "1_till_3_man", partners: "svenska" }, IDAG);
   assert.equal(r.utfall, "kanske");
   assert.equal(bedomPost(p, { partners: "ensam" }, IDAG).utfall, "passar_inte");
 });
 
-test("Labbsamordnare: en aktör passar inte bara med stora konsortier eller stora belopp", () => {
+test("Labbsamordnare: en aktör passar, stora belopp passar inte", () => {
   const p = post("vinnova-labbsamordnare-omstallningslabb-2026");
-  assert.equal(bedomPost(p, { organisationstyp: "foretag", partners: "ensam", bidragsbehov: "0_5_till_2", sektor: ["bygg_fastighet"] }, IDAG).utfall, "kanske");
+  assert.equal(bedomPost(p, { organisationstyp: "foretag", partners: "ensam", bidragsbehov: "0_5_till_2", sektor: ["bygg_fastighet"] }, IDAG).utfall, "passar");
   assert.equal(bedomPost(p, { bidragsbehov: "5_till_20" }, IDAG).utfall, "passar_inte");
 });
