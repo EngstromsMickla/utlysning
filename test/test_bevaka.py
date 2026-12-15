@@ -169,12 +169,22 @@ class Bevakning(unittest.TestCase):
         post = json.loads((self.tmp / "data/poster/vinnova-eureka-smart-call10.json").read_text())
         self.assertIn("2027-01-26", [t["datum"] for t in post["tidpunkter"]])
 
+    def gor_kommande(self, pid="vinnova-omstallningslabb-2026"):
+        """Gör om en post till en planerad utlysning utan sista dag, som den såg ut innan den öppnade."""
+        fil = self.tmp / f"data/poster/{pid}.json"
+        post = json.loads(fil.read_text())
+        post["status"] = "kommande"
+        post["tidpunkter"] = [{"typ": "oppnar", "datum": "2026-12-01", "preliminar": True, "beskrivning": "i december 2026"}]
+        fil.write_text(json.dumps(post, ensure_ascii=False, indent=2))
+
     def test_preliminart_oppningsdatum_andrar_inte_status(self):
+        self.gor_kommande()
         self.kor(self.natet([], []), "2026-12-07")
         post = json.loads((self.tmp / "data/poster/vinnova-omstallningslabb-2026.json").read_text())
         self.assertEqual(post["status"], "kommande")
 
     def test_kommande_post_far_datum_blir_fraga(self):
+        self.gor_kommande()
         vinnova = [vinnova_omg("2026-04251", "Innovationsprojekt i omställningslabb", "2027-03-10T14:00:00")]
         rapport, antal, fynd = self.kor(self.natet(vinnova, []))
         fragor = rapport.split("## Frågor")[1]

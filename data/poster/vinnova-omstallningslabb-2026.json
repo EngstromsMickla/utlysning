@@ -2,94 +2,275 @@
   "id": "vinnova-omstallningslabb-2026",
   "typ": "utlysning",
   "titel": "Innovationsprojekt i omställningslabb för framtidens livsmiljöer",
-  "finansiar": { "id": "vinnova", "namn": "Vinnova (Impact Innovation ShiftSweden)", "partner": ["ShiftSweden"] },
+  "finansiar": {
+    "id": "vinnova",
+    "namn": "Vinnova (Impact Innovation ShiftSweden)",
+    "partner": [
+      "ShiftSweden"
+    ]
+  },
   "program": "Impact Innovation: ShiftSweden",
   "diarienummer": "2026-04251",
-  "sammanfattning": "Innovationsprojekt inom samhällsbyggnad och mobilitet i nya eller befintliga omställningslabb, för attraktiva och tillgängliga livsmiljöer som är fossilfria och resursmedvetna. Teman är bland annat planering, affärs- och verksamhetsmodeller, digitala verktyg, flerbostadshusområden, trafikmiljöer, återbruk, kollektivtrafik och flexibel nybyggnation. Både utforskande projekt och projekt som testar och skalar upp kan söka. Utlysningen är planerad att öppna i december 2026.",
-  "status": "kommande",
-
+  "sammanfattning": "Innovationsprojekt inom samhällsbyggnad och mobilitet i omställningslabb, för fossilfria, resursmedvetna och tillgängliga livsmiljöer. Fyra nya labb: samhällsplanering för resurssmart markanvändning, affärsmodeller i det befintliga, digitala verktyg för livsmiljöer och underhåll av det redan byggda. Fem befintliga labb får kompletterande projekt, bland annat återbruk och att bygga nytt, hållbart och flexibelt.",
+  "status": "oppen",
   "kallor": [
-    { "url": "https://www.vinnova.se/e/utlysning-2024-01497/innovationsprojekt-i-omstallningslabb-2026-04251/", "titel": "Vinnova: Innovationsprojekt i omställningslabb för framtidens livsmiljöer", "roll": "primar", "sprak": "sv", "anmarkning": "Planerad utlysning. Fullständig utlysningstext publiceras när den öppnar." }
+    {
+      "url": "https://www.vinnova.se/e/utlysning-2024-01497/innovationsprojekt-i-omstallningslabb-2026-04251/",
+      "titel": "Vinnova: Innovationsprojekt i omställningslabb för framtidens livsmiljöer",
+      "roll": "primar",
+      "sprak": "sv",
+      "anmarkning": "Utlysningstexten finns på sidan. Läst 2026-12-15."
+    }
   ],
-
   "kontroll": {
-    "senast": "2026-11-25",
+    "senast": "2026-12-15",
     "metod": "manuell",
     "godkand_av": "Dan Engström",
-    "anmarkning": "Sidan för den planerade utlysningen. Datum, kriterier och villkor kompletteras när utlysningen öppnar; bevakningen frågar då."
+    "anmarkning": "Kompletterad från Vinnovas utlysningssida efter att utlysningen öppnat 2026-12-14."
   },
-
-  "precision": "lag",
-  "precision_motivering": "Utlysningen har inte öppnat. Belopp, behörighet och teman är kända, men datum, bedömningskriterier, stödnivåer och projekttid är inte publicerade.",
-
+  "precision": "medel",
+  "precision_motivering": "Datum, belopp, stödnivåer, krav och tre bedömningskriterier är kända. Kriterierna har inga vikter.",
   "filter": {
     "organisationstyp": {
-      "passar": ["kommun_region", "statlig_myndighet", "foretag", "ideell", "universitet_hogskola", "forskningsinstitut"],
-      "kanske": ["vet_ej"],
+      "passar": [
+        "kommun_region",
+        "statlig_myndighet",
+        "foretag",
+        "ideell",
+        "universitet_hogskola",
+        "forskningsinstitut"
+      ],
+      "kanske": [
+        "vet_ej"
+      ],
       "skal": {
         "privatperson": "Projekten görs av aktörer från offentlig sektor, näringsliv, civilsamhälle och forskning."
       }
     },
     "sektor": {
-      "passar": ["bygg_fastighet", "transport", "offentlig_verksamhet"],
-      "kanske": ["digitalisering", "energi", "vatten_miljo", "annat"],
+      "passar": [
+        "bygg_fastighet",
+        "transport",
+        "offentlig_verksamhet"
+      ],
+      "kanske": [
+        "digitalisering",
+        "energi",
+        "vatten_miljo",
+        "annat"
+      ],
       "skal": {
         "digitalisering": "Passar om de digitala verktygen gäller livsmiljöer, samhällsbyggnad eller mobilitet.",
         "ovrigt": "Utlysningen gäller samhällsbyggnad och mobilitet för framtidens livsmiljöer."
       }
     },
     "mognad": {
-      "passar": ["forstudie", "fou", "test_demo", "implementering"],
-      "kanske": ["ide", "vet_ej"],
+      "passar": [
+        "forstudie",
+        "fou",
+        "test_demo",
+        "implementering"
+      ],
+      "kanske": [
+        "ide",
+        "vet_ej"
+      ],
       "skal": {
         "ide": "Utforskande projekt kan söka, men idén behöver en behovsägare och ett omställningslabb att genomföras i."
       }
     },
     "bidragsbehov": {
-      "passar": ["under_0_5", "0_5_till_2", "2_till_5"],
-      "kanske": ["5_till_20", "vet_ej"],
+      "passar": [
+        "under_0_5",
+        "0_5_till_2",
+        "2_till_5"
+      ],
+      "kanske": [
+        "5_till_20",
+        "vet_ej"
+      ],
       "skal": {
-        "5_till_20": "Högst 6 miljoner kronor, och bara för projekt som testar och skalar upp i ett nytt labb.",
+        "5_till_20": "Högst 6 miljoner kronor, och bara för projekt som testar och skalar upp i ett av de fyra nya labben.",
         "over_20": "Högst 6 miljoner kronor per projekt."
       }
     },
     "partners": {
-      "passar": ["svenska", "internationella"],
-      "kanske": ["vet_ej"],
+      "passar": [
+        "svenska",
+        "internationella"
+      ],
+      "kanske": [
+        "vet_ej"
+      ],
       "skal": {
         "ensam": "Minst två aktörer ska medverka, varav en med tydligt behov och nytta av resultaten."
       }
     }
   },
-
   "krav": [
-    { "id": "tva-aktorer", "kategori": "konsortium", "skede": "behorighet", "skarpt": true, "text": "Minst två aktörer ska medverka, varav en med tydligt behov och nytta av resultaten." },
-    { "id": "omstallningslabb", "kategori": "formalia", "skede": "ansokan", "skarpt": false, "text": "Projektet genomförs i ett nytt eller befintligt omställningslabb inom samhällsbyggnad och mobilitet." },
-    { "id": "lang-ansokan", "kategori": "formalia", "skede": "ansokan", "skarpt": false, "text": "Ansökan är en längre ansökan som bedöms i konkurrens. Villkoren publiceras när utlysningen öppnar." }
+    {
+      "id": "tva-parter",
+      "kategori": "konsortium",
+      "skede": "behorighet",
+      "skarpt": true,
+      "text": "Minst två projektparter, varav minst en behovsägare med tydligt behov och nytta av resultaten."
+    },
+    {
+      "id": "koordinator",
+      "kategori": "sokande",
+      "skede": "behorighet",
+      "skarpt": true,
+      "text": "Koordinerande part ska vara en svensk juridisk person med verksamhet i Sverige. Utländska parter behöver filial eller driftställe i Sverige för att få stöd."
+    },
+    {
+      "id": "ej-samordnare",
+      "kategori": "konsortium",
+      "skede": "behorighet",
+      "skarpt": true,
+      "text": "Den som ingår i en ansökan om labbsamordning kan inte samtidigt ingå i en ansökan om innovationsprojekt för samma labb."
+    },
+    {
+      "id": "labbtid",
+      "kategori": "tid",
+      "skede": "ansokan",
+      "skarpt": true,
+      "text": "Varje projekt ska avsätta minst 150 timmar om året till labbets gemensamma arbete och visa sina aktiviteter på ShiftSweden Arena."
+    },
+    {
+      "id": "projektbeskrivning",
+      "kategori": "formalia",
+      "skede": "ansokan",
+      "skarpt": true,
+      "text": "Projektbeskrivning på högst 18 sidor enligt mallen på utlysningssidan, på svenska eller engelska. En sammanfattning skickas också till utlysningar@shiftsweden.se."
+    },
+    {
+      "id": "smf",
+      "kategori": "statsstod",
+      "skede": "ansokan",
+      "skarpt": true,
+      "text": "Små och medelstora företag behöver en undertecknad modellförsäkran, annars räknas de som stora. Den som söker stöd av mindre betydelse ska lämna ett intyg om det."
+    },
+    {
+      "id": "kostnader",
+      "kategori": "budget",
+      "skede": "ansokan",
+      "skarpt": true,
+      "text": "Konsult- och licenskostnader högst 20 procent av en organisations budget; indirekta kostnader högst 30 procent av personalkostnaderna."
+    },
+    {
+      "id": "ej-paborjat",
+      "kategori": "tid",
+      "skede": "ansokan",
+      "skarpt": true,
+      "text": "Projektet får inte påbörjas innan ansökan har lämnats in."
+    }
   ],
-
   "belopp": {
     "min_sek": null,
     "max_sek": 6000000,
     "galler": "Per projekt, beroende på labb och projekttyp",
-    "stodniva": [],
+    "stodniva": [
+      {
+        "aktor": "Universitet, högskolor, institut och offentliga aktörer utan ekonomisk verksamhet",
+        "max_andel": 1.0
+      },
+      {
+        "aktor": "Små företag, utforskande projekt (industriell forskning)",
+        "max_andel": 0.7,
+        "anmarkning": "80 procent med bonusgrund."
+      },
+      {
+        "aktor": "Medelstora företag, utforskande projekt",
+        "max_andel": 0.6,
+        "anmarkning": "75 procent med bonusgrund."
+      },
+      {
+        "aktor": "Stora företag, utforskande projekt",
+        "max_andel": 0.5,
+        "anmarkning": "65 procent med bonusgrund."
+      },
+      {
+        "aktor": "Små företag, testa och skala upp (experimentell utveckling)",
+        "max_andel": 0.45,
+        "anmarkning": "60 procent med bonusgrund."
+      },
+      {
+        "aktor": "Medelstora företag, testa och skala upp",
+        "max_andel": 0.35,
+        "anmarkning": "50 procent med bonusgrund."
+      },
+      {
+        "aktor": "Stora företag, testa och skala upp",
+        "max_andel": 0.25,
+        "anmarkning": "40 procent med bonusgrund."
+      },
+      {
+        "aktor": "Stöd av mindre betydelse till företag",
+        "max_andel": 1.0,
+        "anmarkning": "Högst 300 000 euro under tre år."
+      }
+    ],
     "total_budget_sek": 125000000,
-    "loptid_max_manader": null,
-    "anmarkning": "Nya labb: utforskande projekt högst 3 miljoner kronor, projekt som testar och skalar upp högst 6 miljoner. Befintliga labb: utforskande projekt högst 2 miljoner, testa och skala upp högst 3 miljoner."
+    "loptid_max_manader": 36,
+    "anmarkning": "Projektet som helhet får högst 75 procent av sina stödberättigande kostnader. Nya labb: utforskande högst 3 miljoner kronor och 24 månader, testa och skala upp högst 6 miljoner och 36 månader. Befintliga labb: utforskande högst 2 miljoner och 18 månader (24 för Bygga nytt), testa och skala upp högst 3 miljoner och 18 månader (30 för Bygga nytt)."
   },
-
   "bedomning": {
-    "typ": "ingen",
-    "galler_steg": "Bedömningskriterierna publiceras när utlysningen öppnar.",
-    "kriterier": []
+    "typ": "kriterier",
+    "kriterier": [
+      {
+        "id": "potential",
+        "rubrik": "Potential",
+        "vikt": null,
+        "aspekter": [
+          "Vilka effekter och vilket värde som kan förväntas av projektet."
+        ]
+      },
+      {
+        "id": "aktorer",
+        "rubrik": "Aktörer",
+        "vikt": null,
+        "aspekter": [
+          "Deltagarnas kompetens och förmåga att genomföra projektet.",
+          "Om behovsägaren har tydligt engagemang och mandat."
+        ]
+      },
+      {
+        "id": "genomforbarhet",
+        "rubrik": "Genomförbarhet",
+        "vikt": null,
+        "aspekter": [
+          "Hur realistiska plan, budget och tidsplan är.",
+          "Om det finns en trovärdig plan för att förankra och sprida resultaten."
+        ]
+      }
+    ]
   },
-
   "tidpunkter": [
-    { "typ": "oppnar", "datum": "2026-12-01", "preliminar": true, "beskrivning": "i december 2026" }
+    {
+      "typ": "oppnar",
+      "datum": "2026-12-14"
+    },
+    {
+      "typ": "sista_dag",
+      "datum": "2027-03-08",
+      "tid": "14:00"
+    },
+    {
+      "typ": "beslut",
+      "datum": "2027-06-01"
+    },
+    {
+      "typ": "projektstart_senast",
+      "datum": "2027-06-04",
+      "beskrivning": "Tidigast och senast 4 juni 2027."
+    },
+    {
+      "typ": "projektslut_senast",
+      "datum": "2030-06-04"
+    }
   ],
-
   "osakerheter": [
-    "Utlysningen har inte öppnat. Sista dag, bedömningskriterier, stödnivåer och projekttid är inte publicerade.",
-    "Öppningsdatumet är bara angivet som december 2026."
+    "Bedömningskriterierna har inga vikter.",
+    "Informationsmöten har inte hittats på utlysningssidan."
   ]
 }
